@@ -995,7 +995,7 @@ function enhanced(panel,idx){
   const s=st||{};saves=Array.isArray(s.saves)?s.saves.filter(validReport):[];
   reportSwitch([0,1,2].includes(s.mode)?s.mode:0);if(layouts[mode][s.story]!==undefined){story=s.story;observation()}
   if(Array.isArray(s.history))for(const [k,q] of s.history)if(has(k))line(k,q,false);
-  if(!st&&!hybrid){story=2;observation();line('tax',qa.tax[0],false)}
+  if(!st&&!hybrid){story=2;observation()}
   if(st){
    if(!hybrid&&Array.isArray(s.parts)&&s.parts.length&&s.parts.every(has)){
     parts=[...new Set(s.parts)];
